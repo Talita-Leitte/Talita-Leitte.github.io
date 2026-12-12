@@ -476,11 +476,14 @@ a {
 
 .section-head {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 28px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
   margin-bottom: 40px;
+}
+
+.section-head > div:first-child {
+  width: 100%;
 }
 
 .section-kicker {
@@ -503,14 +506,14 @@ a {
 .section-title {
   font-size: clamp(1.65rem, 2.7vw, 2.25rem);
   font-weight: 700;
-  max-width: 28ch;
+  max-width: none;
 }
 
 .section-desc {
   margin-top: 12px;
   font-size: 1rem;
   color: var(--muted);
-  max-width: 66ch;
+  max-width: none;
 }
 
 /* FILTROS DE PROJETOS */

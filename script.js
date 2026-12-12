@@ -5,7 +5,7 @@
     pt: {
       pageTitle: "Talita Leite Silva | Portfólio de Projetos e Operações de IA",
       metaDesc:
-        "Portfólio executivo de Talita Leite Silva: Coordenadora de Projetos e Operações de IA, AI Project Manager, Automação de Processos, Transformação Digital, PMO e Business Intelligence (BI).",
+        "Portfólio executivo de Talita Leite Silva: Coordenadora de Projetos e Operações, PMO, Transformação Digital, Gestão Ágil, Business Intelligence (BI) e IA Aplicada.",
       skip: "Ir para o conteúdo principal",
       "nav.projects": "Projetos",
       "nav.cases": "Estudos de caso",
@@ -14,11 +14,11 @@
       "nav.contact": "Contato",
 
       "hero.eyebrow": "Portfólio Executivo de Projetos",
-      "hero.role": "Coordenadora de Projetos e Operações de IA | AI Project Manager",
+      "hero.role": "Coordenadora de Projetos e Operações | PMO, Transformação Digital, Gestão Ágil, BI e IA Aplicada",
       "hero.subtitle":
-        "Automação de Processos | Transformação Digital | PMO | Business Intelligence (BI)",
+        "AI Project Manager | Operações de IA (AI Ops) | Automação de Processos | Governança e Integração de Sistemas",
       "hero.lead":
-        "Mais de 10 anos liderando projetos digitais, operações e transformação de negócios de ponta a ponta. Experiência na estruturação de PMO ágil para squads multidisciplinares e diretorias C-level, com entregas recentes em integração de 22 sistemas corporativos, automação, inteligência artificial e redução de 50% em OpEx.",
+        "Mais de 10 anos liderando projetos digitais, operações e transformação digital de ponta a ponta. Experiência na estruturação de PMO, governança ágil e híbrida (Scrum, Kanban, OKRs e KPIs) para squads multidisciplinares e liderança executiva (C-level). Entregas recentes com integração de 22 sistemas corporativos via APIs, Business Intelligence (BI), automação de processos, inteligência artificial aplicada e redução de 50% nas despesas operacionais (OpEx).",
       "hero.ctaProjects": "Ver projetos",
       "hero.ctaPdf": "Baixar / Ver Portfólio em PDF",
       "hero.ctaLinkedin": "LinkedIn",
@@ -351,7 +351,7 @@
     en: {
       pageTitle: "Talita Leite Silva | AI Project Management and Operations Portfolio",
       metaDesc:
-        "Executive portfolio of Talita Leite Silva: AI Project Manager, AI Operations (AI Ops), Process Automation, Digital Transformation, PMO, and Business Intelligence (BI).",
+        "Executive portfolio of Talita Leite Silva: Project and Operations Coordinator, PMO, Digital Transformation, Agile Management, Business Intelligence (BI), and Applied AI.",
       skip: "Skip to main content",
       "nav.projects": "Projects",
       "nav.cases": "Case Studies",
@@ -360,11 +360,11 @@
       "nav.contact": "Contact",
 
       "hero.eyebrow": "Executive Project Portfolio",
-      "hero.role": "AI Project Manager | AI Operations & Digital Transformation Coordinator",
+      "hero.role": "Project and Operations Coordinator | PMO, Digital Transformation, Agile Management, BI & Applied AI",
       "hero.subtitle":
-        "Process Automation | Digital Transformation | PMO | Business Intelligence (BI)",
+        "AI Project Manager | AI Operations (AI Ops) | Process Automation | Governance & Systems Integration",
       "hero.lead":
-        "Over 10 years leading digital projects, operations, and business transformation end to end. Experience structuring agile PMO governance for cross-functional squads and C-level leadership, with recent deliveries integrating 22 corporate systems, process automation, artificial intelligence, and reducing OpEx by 50%.",
+        "Over 10 years leading end-to-end digital projects, operations, and business transformation. Proven track record structuring PMO governance, Agile and Hybrid delivery (Scrum, Kanban, OKRs, and KPIs) for cross-functional squads and C-level executives. Recent deliveries include integrating 22 enterprise systems via APIs, Business Intelligence (BI), process automation, applied artificial intelligence, and reducing operating expenses (OpEx) by 50%.",
       "hero.ctaProjects": "View projects",
       "hero.ctaPdf": "Download / View PDF Portfolio",
       "hero.ctaLinkedin": "LinkedIn",
