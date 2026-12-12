@@ -16,7 +16,7 @@
       "hero.subtitle":
         "PMO | Transformação Digital | Gestão Ágil e Híbrida | Integração de Sistemas | BI e IA Aplicada",
       "hero.lead":
-        "Mais de 10 anos liderando projetos digitais, operações e transformação de negócios de ponta a ponta. Experiência na estruturação de PMO ágil para squads multidisciplinares e diretorias C-level, com entregas recentes em integração de 22 sistemas corporativos, automação, inteligência artificial e redução de 50% em OpEx.",
+        "Mais de 10 anos liderando projetos digitais, operações e transformação digital de ponta a ponta. Experiência na estruturação de PMO, governança ágil e híbrida (Scrum, Kanban, OKRs e KPIs) para squads multidisciplinares e liderança executiva (C-level). Entregas recentes com integração de 22 sistemas corporativos via APIs, Business Intelligence (BI), automação de processos, inteligência artificial aplicada e redução de 50% nas despesas operacionais (OpEx).",
       "hero.ctaProjects": "Ver projetos",
       "hero.ctaPdf": "Baixar / Ver Portfólio em PDF",
       "hero.ctaLinkedin": "LinkedIn",
@@ -294,7 +294,7 @@
       "hero.subtitle":
         "PMO | Digital Transformation | Agile and Hybrid Delivery | Systems Integration | BI and Applied AI",
       "hero.lead":
-        "Over 10 years leading digital projects, operations, and business transformation end to end. Experience structuring agile PMO governance for cross-functional squads and C-level leadership, with recent deliveries integrating 22 corporate systems, process automation, applied artificial intelligence, and reducing OpEx by 50%.",
+        "Over 10 years leading end-to-end digital projects, operations, and business transformation. Proven track record structuring PMO governance, Agile and Hybrid delivery (Scrum, Kanban, OKRs, and KPIs) for cross-functional squads and C-level executives. Recent deliveries include integrating 22 enterprise systems via APIs, Business Intelligence (BI), process automation, applied artificial intelligence, and reducing operating expenses (OpEx) by 50%.",
       "hero.ctaProjects": "View projects",
       "hero.ctaPdf": "Download / View PDF Portfolio",
       "hero.ctaLinkedin": "LinkedIn",
@@ -600,7 +600,7 @@
       const items = dict[key];
       if (Array.isArray(items)) {
         el.innerHTML = items.map(function (item) {
-          return '<span class="tag">' + item + "</span>";
+          return '<span class="chip">' + item + "</span>";
         }).join("");
       }
     });
@@ -610,6 +610,12 @@
       btn.classList.toggle("is-active", isCurrent);
       btn.setAttribute("aria-pressed", isCurrent ? "true" : "false");
     });
+
+    try {
+      window.localStorage.setItem("portfolio-lang", currentLang);
+    } catch (e) {
+      // Ignore storage errors in private mode
+    }
 
     const copyBtn = document.getElementById("copy-email-btn");
     if (copyBtn && copyBtn.dataset.copiedState !== "1") {
@@ -657,7 +663,39 @@
     });
   }
 
-  const params = new URLSearchParams(window.location.search);
-  const initialLang = params.get("lang") === "en" ? "en" : "pt";
-  applyLanguage(initialLang);
+  const menuToggle = document.querySelector(".menu-toggle");
+  const mobileNav = document.getElementById("mobile-nav");
+  if (menuToggle && mobileNav) {
+    menuToggle.addEventListener("click", function () {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", isOpen ? "false" : "true");
+      mobileNav.hidden = isOpen;
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        menuToggle.setAttribute("aria-expanded", "false");
+        mobileNav.hidden = true;
+      });
+    });
+  }
+
+  function detectInitialLang() {
+    const params = new URLSearchParams(window.location.search);
+    const paramLang = params.get("lang");
+    if (paramLang === "en" || paramLang === "pt") {
+      return paramLang;
+    }
+    try {
+      const saved = window.localStorage.getItem("portfolio-lang");
+      if (saved === "en" || saved === "pt") {
+        return saved;
+      }
+    } catch (e) {
+      // Ignore storage errors
+    }
+    return "pt";
+  }
+
+  applyLanguage(detectInitialLang());
 })();
