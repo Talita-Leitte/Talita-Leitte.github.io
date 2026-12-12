@@ -360,7 +360,7 @@
       "nav.contact": "Contact",
 
       "hero.eyebrow": "Executive Project Portfolio",
-      "hero.role": "Project and Operations Coordinator | PMO, Digital Transformation, Agile Management, BI & Applied AI",
+      "hero.role": "Project and Operations Manager | PMO, Digital Transformation, Agile, Business Intelligence, Applied AI",
       "hero.subtitle":
         "AI Project Manager | AI Operations (AI Ops) | Process Automation | Governance & Systems Integration",
       "hero.lead":
