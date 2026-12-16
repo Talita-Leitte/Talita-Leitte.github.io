@@ -162,7 +162,7 @@
       "exp.kicker": "Trajetória profissional",
       "exp.title": "Mais de 10 anos unindo coordenação de projetos, comunicação digital e Martech",
       "exp.e1period": "03/2023 a 10/2026",
-      "exp.e1sector": "Soluções de Marketing e BI",
+      "exp.e1sector": "Inteligência em Negócios | Soluções de Marketing e BI",
       "exp.e1role": "Coordenadora de Projetos, Operações e Marketing Digital",
       "exp.e1desc":
         "Planejamento tático-operacional e execução orçamentária de squads de 10 a 15 profissionais, implantação omnichannel em WhatsApp Business e Zoho CRM (-90% espera, -60% churn), integração de 22 sistemas em BI (-50% OpEx, 80% relatórios automatizados) e eficiência de funil (+51,5% faturamento anual).",
@@ -402,7 +402,7 @@
       "exp.kicker": "Career timeline",
       "exp.title": "Over 10 years combining project coordination, digital communication, and Martech",
       "exp.e1period": "03/2023 to 10/2026",
-      "exp.e1sector": "Marketing and BI Solutions",
+      "exp.e1sector": "Business Intelligence | Marketing and BI Solutions",
       "exp.e1role": "Project, Operations and Digital Marketing Coordinator",
       "exp.e1desc":
         "Tactical-operational planning and budget execution for 10 to 15-person squads, omnichannel rollout in WhatsApp Business and Zoho CRM (-90% wait time, -60% churn), 22-system BI integration (-50% OpEx, 80% automated reports), and funnel optimization (+51.5% annual revenue).",
