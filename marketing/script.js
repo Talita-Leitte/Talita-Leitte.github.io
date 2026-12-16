@@ -230,9 +230,8 @@
         "<strong>Espanhol</strong><span>Intermediário (leitura, escrita e compreensão auditiva; conversação em desenvolvimento)</span>"
       ],
       "contact.kicker": "Contato",
-      "contact.title": "Vamos conversar sobre projetos de comunicação, marketing digital e Martech",
       "contact.desc":
-        "Disponível para posições de Coordenação de Projetos com visão estratégica de comunicação, marketing digital, CRM, automação de jornadas, dados e Martech.",
+        "Disponível para posições de Coordenação e Gestão de Projetos em empresas e agências de marketing e publicidade, liderando planejamento, operações, campanhas, contas, branding, performance, dados e tecnologias aplicadas ao crescimento.",
       "contact.emailLabel": "E-mail",
       "contact.phoneLabel": "Telefone",
       "contact.copy": "Copiar",
@@ -471,9 +470,8 @@
         "<strong>Spanish</strong><span>Intermediate (reading, writing, and listening; speaking in progress)</span>"
       ],
       "contact.kicker": "Contact",
-      "contact.title": "Let's talk about communication, digital marketing, and Martech projects",
       "contact.desc":
-        "Available for Project Coordination roles with strategic focus on communication, digital marketing, CRM, journey automation, analytics, and Martech.",
+        "Available for Project Coordination and Project Management roles in companies and marketing or advertising agencies, leading planning, operations, campaigns, accounts, branding, performance, data, and growth technologies.",
       "contact.emailLabel": "E-mail",
       "contact.phoneLabel": "Phone",
       "contact.copy": "Copy",
