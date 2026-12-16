@@ -50,7 +50,7 @@
       "p1.obj":
         "Estruturar e implantar uma operação omnichannel integrada para eliminar barreiras na jornada do usuário, acelerar respostas e sustentar réguas automatizadas de relacionamento e retenção com rastreabilidade.",
       "p1.bullets": [
-        "Condução ponta a ponta do <strong>escopo</strong>, <strong>cronograma</strong>, <strong>homologação funcional</strong> e entrada em produção da arquitetura omnichannel.",
+        "Condução ponta a ponta (<strong>E2E</strong>) do <strong>escopo</strong>, <strong>cronograma</strong>, <strong>gestão de mudanças</strong>, <strong>homologação funcional (UAT)</strong> e <strong>Go-Live</strong> da arquitetura omnichannel.",
         "Supervisão técnica das equipes de comunicação, implantação e tecnologia na integração entre <strong>WhatsApp Business</strong>, web, <strong>Zoho CRM</strong> e ERPs.",
         "Estruturação de <strong>segmentação de bases</strong>, <strong>campanhas de disparo em massa</strong>, gatilhos comportamentais e <strong>fluxos automatizados</strong> orientados por dados.",
         "Monitoramento contínuo de barreiras na jornada e <strong>indicadores de desempenho</strong> para ampliar retenção, <strong>LTV</strong> e reduzir perda de clientes."
@@ -73,8 +73,8 @@
       "p2.obj":
         "Reorganizar a alocação de orçamento entre canais pagos e orgânicos e modelar a jornada completa de aquisição e conversão para ampliar faturamento e contratos fechados com maior retorno sobre investimento (ROAS).",
       "p2.bullets": [
-        "Elaboração do <strong>planejamento tático-operacional</strong> anual, metas de funil (<strong>MQL e SQL</strong>) e <strong>execução orçamentária</strong> integrada entre marketing, vendas e operações.",
-        "Coordenação de análises omnichannel envolvendo <strong>Google Ads</strong>, <strong>Meta Ads</strong>, tráfego orgânico, indicações e mídia offline para maximização de <strong>ROI, ROAS, CPR e CPL</strong>.",
+        "Elaboração do <strong>planejamento tático-operacional</strong> anual, metas de funil (<strong>MQL e SQL</strong>) e <strong>execução orçamentária (budget)</strong> integrada entre marketing, vendas e operações.",
+        "Coordenação de análises omnichannel envolvendo <strong>Google Ads</strong>, <strong>Meta Ads</strong>, tráfego orgânico, indicações e mídia offline para maximização de <strong>ROI, ROAS, CAC, CPR e CPL</strong>.",
         "Modelagem comportamental da jornada e <strong>priorização geográfica</strong> de investimento para aumentar qualificação de tráfego e taxa de conversão.",
         "Condução de ciclos comparativos de performance e relatórios executivos para tomada de decisão junto às lideranças."
       ],
@@ -87,7 +87,7 @@
         "Execução Orçamentária",
         "Google Ads e Meta Ads",
         "Eficiência de Funil (MQL e SQL)",
-        "ROI, ROAS, CPR e CPL",
+        "ROI, ROAS, CAC, CPR e CPL",
         "Marketing Analytics"
       ],
       "p3.meta": "H8 Brasil | Coordenadora de Projetos, Operações e Marketing Digital | 2023 a 2026",
@@ -96,9 +96,9 @@
       "p3.obj":
         "Eliminar silos de informação entre marketing, comercial e tecnologia, unificando dados de campanhas, CRM e operações em um painel central de BI para antecipar riscos e reduzir custos operacionais.",
       "p3.bullets": [
-        "Coordenação de <strong>squad multidisciplinar de 10 a 15 profissionais</strong> (comunicação, marketing, dados e tecnologia) com gestão de backlog, cronogramas, OKRs e KPIs.",
+        "Coordenação de <strong>squad multidisciplinar de 10 a 15 profissionais</strong> (comunicação, marketing, dados e tecnologia) em <strong>gestão híbrida (Scrum, Kanban, PMBOK e OKRs)</strong> com gestão de roadmap, backlog, cronogramas e KPIs.",
         "Integração de <strong>22 sistemas e 29 processos</strong> via <strong>APIs REST</strong>, <strong>webhooks</strong> e servidores <strong>MCP</strong>, conectando ferramentas de mídia, mensageria e gestão.",
-        "Estruturação de <strong>painéis de indicadores de desempenho</strong> em BI para antecipação de riscos, controle de SLA e articulação com áreas internas, parceiros e fornecedores.",
+        "Estruturação de <strong>governança de PMO</strong> e painéis de <strong>indicadores de desempenho, SLA e BI</strong> para <strong>gestão e antecipação de riscos</strong>, redução de <strong>Lead Time</strong> e articulação com áreas internas, parceiros e fornecedores.",
         "Aplicação de <strong>automação e IA</strong> em produção para eliminar rotinas manuais de consolidação de relatórios."
       ],
       "p3.r1": "sistemas e processos integrados em painel único",
@@ -120,7 +120,7 @@
       "p4.obj":
         "Dar previsibilidade, governança e rigor analítico a um portfólio de contas B2B e B2C com mais de R$ 12 milhões anuais em receita, reduzindo gargalos operacionais e sustentando crescimento de margem e retenção.",
       "p4.bullets": [
-        "Condução de <strong>planos de trabalho</strong>, escopo, cronogramas, <strong>execução orçamentária</strong> e metas para contas de mídia paga, conteúdo e performance.",
+        "Condução de <strong>governança de PMO</strong>, <strong>planos de trabalho</strong>, escopo, cronogramas, <strong>gestão de riscos</strong>, <strong>execução orçamentária</strong> e metas para contas de mídia paga, conteúdo e performance.",
         "Implantação de rotinas trimestrais por <strong>OKRs e KPIs</strong> com <strong>Scrum e Kanban</strong>, orientando e supervisionando squads de 7 a 10 profissionais.",
         "Realização de análises de mercado, concorrência e rentabilidade para orientar decisões de expansão e mix de canais.",
         "Condução de reuniões de acompanhamento e governança entre áreas internas, parceiros, fornecedores e diretoria."
@@ -143,9 +143,9 @@
       "p5.obj":
         "Estruturar o ciclo completo de projetos digitais (aquisição, inbound marketing e implantação web) com previsibilidade de entrega, redução do custo por lead e expansão sustentável de receita.",
       "p5.bullets": [
-        "Coordenação de equipe de 10 profissionais na entrega ponta a ponta de projetos de <strong>comunicação digital e implantação web</strong> (briefing, cronograma, execução, <strong>homologação e lançamento</strong>).",
-        "Liderança de projetos de <strong>aquisição e qualificação de leads (MQL e SQL)</strong>, mídia paga e <strong>inbound marketing</strong> para contas B2B e B2C, com foco em <strong>CPL, CPR e ROI</strong>.",
-        "Consolidação de relatórios executivos com dados financeiros, operacionais e de marketing para <strong>controle orçamentário</strong> e viabilidade de expansão."
+        "Coordenação de equipe de 10 profissionais na entrega ponta a ponta (<strong>E2E</strong>) de projetos de <strong>comunicação digital e implantação web</strong> com <strong>métodos ágeis e preditivos</strong> (briefing, definição de escopo, alocação de recursos, cronograma, gestão de riscos, <strong>homologação UAT e Go-Live</strong>).",
+        "Liderança de projetos de <strong>aquisição e qualificação de leads (MQL e SQL)</strong>, mídia paga e <strong>inbound marketing</strong> para contas B2B e B2C, com foco em <strong>CAC, CPL, CPR e ROI</strong>.",
+        "Consolidação de <strong>relatórios executivos e status reports</strong> com dados financeiros, operacionais e de marketing para <strong>gestão de orçamento (budget)</strong>, viabilidade e ROI."
       ],
       "p5.r1": "crescimento médio em leads qualificados",
       "p5.r2": "redução no custo por lead (CPL)",
@@ -180,10 +180,10 @@
       "skills.title": "Rigor de gestão de projetos com domínio prático de comunicação, Martech e IA",
       "skills.c1Title": "Gestão e Coordenação de Projetos",
       "skills.c1List": [
-        "Planejamento tático-operacional, planos de trabalho e cronogramas",
-        "Execução orçamentária, gestão e antecipação de riscos",
-        "Governança de projetos (PMO), Scrum, Kanban, OKRs e KPIs",
-        "Supervisão técnica de equipes multidisciplinares",
+        "Planejamento tático-operacional, planos de trabalho, escopo, roadmap, backlog e cronogramas",
+        "Gestão híbrida (Ágil, Scrum, Kanban, Preditivo e PMBOK), PMO, OKRs e KPIs",
+        "Execução orçamentária (budget), cumprimento de prazos, SLA, Lead Time e gestão de riscos",
+        "Gestão de mudanças, homologação (UAT), Go-Live e supervisão técnica de equipes",
         "Articulação com áreas internas, parceiros e fornecedores"
       ],
       "skills.c2Title": "Comunicação e Marketing Digital",
@@ -191,7 +191,7 @@
         "Mídia paga (Meta Ads e Google Ads) e estratégias orgânicas",
         "Jornada completa do usuário (atração, conversão, engajamento, permanência e conclusão)",
         "SEO, Inbound Marketing, Branding e gestão de conteúdo",
-        "Testes A/B, otimização de funil (MQL e SQL), LTV, ROI, ROAS, CPR e CPL"
+        "Testes A/B, otimização de funil (MQL e SQL), CAC, LTV, ROI, ROAS, CPR e CPL"
       ],
       "skills.c3Title": "Martech, CRM e Automação",
       "skills.c3List": [
@@ -290,7 +290,7 @@
       "p1.obj":
         "Structure and deploy an integrated omnichannel operation to remove friction across the user journey, accelerate response times, and sustain traceable automated relationship and retention flows.",
       "p1.bullets": [
-        "End-to-end ownership of <strong>scope</strong>, <strong>schedule</strong>, <strong>functional UAT</strong>, and production rollout of the omnichannel architecture.",
+        "End-to-end (<strong>E2E</strong>) ownership of <strong>scope</strong>, <strong>schedule</strong>, <strong>change management</strong>, <strong>functional UAT</strong>, and <strong>Go-Live</strong> of the omnichannel architecture.",
         "Technical supervision of communication, rollout, and tech teams integrating <strong>WhatsApp Business</strong>, web, <strong>Zoho CRM</strong>, and ERPs.",
         "Design of <strong>audience segmentation</strong>, <strong>mass messaging campaigns</strong>, behavioral triggers, and data-driven <strong>automated workflows</strong>.",
         "Continuous monitoring of journey barriers and <strong>performance KPIs</strong> to expand retention, increase <strong>LTV</strong>, and reduce churn."
@@ -314,7 +314,7 @@
         "Reallocate budget across paid and organic channels and model the end-to-end acquisition and conversion journey to expand annual revenue and closed contracts with stronger return on ad spend (ROAS).",
       "p2.bullets": [
         "Annual <strong>tactical-operational planning</strong>, funnel targets (<strong>MQL and SQL</strong>), and integrated <strong>budget execution</strong> across marketing, sales, and operations.",
-        "Coordination of omnichannel performance analyses across <strong>Google Ads</strong>, <strong>Meta Ads</strong>, organic traffic, referrals, and offline media to maximize <strong>ROI, ROAS, CPR, and CPL</strong>.",
+        "Coordination of omnichannel performance analyses across <strong>Google Ads</strong>, <strong>Meta Ads</strong>, organic traffic, referrals, and offline media to maximize <strong>ROI, ROAS, CAC, CPR, and CPL</strong>.",
         "Behavioral journey modeling and <strong>geographic investment prioritization</strong> to elevate traffic qualification and conversion rates.",
         "Comparative performance review cycles and executive reporting to support leadership decision-making."
       ],
@@ -327,7 +327,7 @@
         "Budget Execution",
         "Google Ads and Meta Ads",
         "Funnel Efficiency (MQL and SQL)",
-        "ROI, ROAS, CPR and CPL",
+        "ROI, ROAS, CAC, CPR and CPL",
         "Marketing Analytics"
       ],
       "p3.meta": "H8 Brasil | Project, Operations and Digital Marketing Coordinator | 2023 to 2026",
@@ -336,9 +336,9 @@
       "p3.obj":
         "Eliminate information silos across marketing, sales, and technology by unifying campaign, CRM, and operational data in a central BI hub to anticipate risks and reduce operating expenses.",
       "p3.bullets": [
-        "Coordination of a <strong>10 to 15-person multidisciplinary squad</strong> (communication, marketing, data, and tech) managing backlog, schedules, OKRs, and KPIs.",
+        "Coordination of a <strong>10 to 15-person multidisciplinary squad</strong> (communication, marketing, data, and tech) using <strong>hybrid management (Scrum, Kanban, PMBOK, and OKRs)</strong> for roadmap, backlog, schedules, and KPIs.",
         "Integration of <strong>22 systems and 29 processes</strong> via <strong>REST APIs</strong>, <strong>webhooks</strong>, and <strong>MCP</strong> servers, connecting media, messaging, and management tools.",
-        "Design of <strong>BI performance dashboards</strong> for risk anticipation, SLA tracking, and alignment with internal teams, partners, and vendors.",
+        "Design of <strong>PMO governance</strong> and <strong>BI performance and SLA dashboards</strong> for <strong>risk anticipation</strong>, <strong>Lead Time</strong> reduction, and alignment with internal teams, partners, and vendors.",
         "Deployment of <strong>automation and applied AI</strong> in production to eliminate manual reporting routines."
       ],
       "p3.r1": "systems and processes unified in a single hub",
@@ -360,7 +360,7 @@
       "p4.obj":
         "Bring predictability, governance, and analytical rigor to a B2B and B2C portfolio exceeding BRL 12M in annual revenue, reducing bottlenecks while growing margin and retention.",
       "p4.bullets": [
-        "Management of <strong>work plans</strong>, scope, schedules, <strong>budget execution</strong>, and targets across paid media, content, and performance accounts.",
+        "Management of <strong>PMO governance</strong>, <strong>work plans</strong>, scope, schedules, <strong>risk management</strong>, <strong>budget execution</strong>, and targets across paid media, content, and performance accounts.",
         "Rollout of quarterly <strong>OKR and KPI</strong> cadences with <strong>Scrum and Kanban</strong>, guiding and supervising squads of 7 to 10 professionals.",
         "Market, competitive, and profitability analyses to guide expansion decisions and channel mix.",
         "Governance and status meetings aligning internal teams, partners, vendors, and executive leadership."
@@ -383,9 +383,9 @@
       "p5.obj":
         "Structure end-to-end delivery for digital projects (acquisition, inbound marketing, and web rollouts) with delivery predictability, lower cost per lead, and sustainable revenue expansion.",
       "p5.bullets": [
-        "Coordination of a 10-person team delivering <strong>digital communication and web rollout projects</strong> end to end (briefing, schedule, execution, <strong>QA validation, and Go-Live</strong>).",
-        "Leadership of <strong>lead acquisition and qualification (MQL and SQL)</strong>, paid media, and <strong>inbound marketing</strong> projects for B2B and B2C accounts, focused on <strong>CPL, CPR, and ROI</strong>.",
-        "Executive reporting consolidating financial, operational, and marketing data for <strong>budget control</strong> and expansion feasibility."
+        "Coordination of a 10-person team delivering <strong>digital communication and web rollout projects</strong> end to end (<strong>E2E</strong>) with <strong>agile and predictive methods</strong> (briefing, scope definition, resource allocation, schedule, risk management, <strong>UAT, and Go-Live</strong>).",
+        "Leadership of <strong>lead acquisition and qualification (MQL and SQL)</strong>, paid media, and <strong>inbound marketing</strong> projects for B2B and B2C accounts, focused on <strong>CAC, CPL, CPR, and ROI</strong>.",
+        "Executive <strong>status reports</strong> consolidating financial, operational, and marketing data for <strong>budget management</strong>, feasibility, and project ROI."
       ],
       "p5.r1": "average growth in qualified leads",
       "p5.r2": "reduction in cost per lead (CPL)",
@@ -420,10 +420,10 @@
       "skills.title": "Project management rigor with hands-on fluency in communication, Martech, and AI",
       "skills.c1Title": "Project Management and Coordination",
       "skills.c1List": [
-        "Tactical-operational planning, work plans, and schedules",
-        "Budget execution, risk management, and risk anticipation",
-        "Project governance (PMO), Scrum, Kanban, OKRs, and KPIs",
-        "Technical supervision of multidisciplinary teams",
+        "Tactical-operational planning, work plans, scope, roadmap, backlog, and schedules",
+        "Hybrid management (Agile, Scrum, Kanban, Predictive, PMBOK), PMO, OKRs, and KPIs",
+        "Budget execution, on-time delivery, SLA, Lead Time, and risk management",
+        "Change management, UAT, Go-Live, and technical team supervision",
         "Alignment with internal areas, partners, and vendors"
       ],
       "skills.c2Title": "Communication and Digital Marketing",
@@ -431,7 +431,7 @@
         "Paid media (Meta Ads and Google Ads) and organic strategies",
         "Full user journey (acquisition, conversion, engagement, retention, and completion)",
         "SEO, Inbound Marketing, Branding, and content management",
-        "A/B testing, funnel optimization (MQL and SQL), LTV, ROI, ROAS, CPR, and CPL"
+        "A/B testing, funnel optimization (MQL and SQL), CAC, LTV, ROI, ROAS, CPR, and CPL"
       ],
       "skills.c3Title": "Martech, CRM and Automation",
       "skills.c3List": [
