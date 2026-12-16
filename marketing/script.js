@@ -53,7 +53,7 @@
         "Condução ponta a ponta do <strong>escopo</strong>, <strong>cronograma</strong>, <strong>homologação funcional</strong> e entrada em produção da arquitetura omnichannel.",
         "Supervisão técnica das equipes de comunicação, implantação e tecnologia na integração entre <strong>WhatsApp Business</strong>, web, <strong>Zoho CRM</strong> e ERPs.",
         "Estruturação de <strong>segmentação de bases</strong>, <strong>campanhas de disparo em massa</strong>, gatilhos comportamentais e <strong>fluxos automatizados</strong> orientados por dados.",
-        "Monitoramento contínuo de barreiras na jornada e <strong>indicadores de desempenho</strong> para ajustes rápidos e redução de perda de clientes."
+        "Monitoramento contínuo de barreiras na jornada e <strong>indicadores de desempenho</strong> para ampliar retenção, <strong>LTV</strong> e reduzir perda de clientes."
       ],
       "p1.r1": "redução no tempo de espera no atendimento",
       "p1.r2": "redução no churn de clientes",
@@ -73,8 +73,8 @@
       "p2.obj":
         "Reorganizar a alocação de orçamento entre canais pagos e orgânicos e modelar a jornada completa de aquisição e conversão para ampliar faturamento e contratos fechados com maior retorno sobre investimento (ROAS).",
       "p2.bullets": [
-        "Elaboração do <strong>planejamento tático-operacional</strong> anual, metas de funil e <strong>execução orçamentária</strong> integrada entre marketing, vendas e operações.",
-        "Coordenação de análises omnichannel envolvendo <strong>Google Ads</strong>, <strong>Meta Ads</strong>, tráfego orgânico, indicações e mídia offline para realocação inteligente de verba.",
+        "Elaboração do <strong>planejamento tático-operacional</strong> anual, metas de funil (<strong>MQL e SQL</strong>) e <strong>execução orçamentária</strong> integrada entre marketing, vendas e operações.",
+        "Coordenação de análises omnichannel envolvendo <strong>Google Ads</strong>, <strong>Meta Ads</strong>, tráfego orgânico, indicações e mídia offline para maximização de <strong>ROI, ROAS, CPR e CPL</strong>.",
         "Modelagem comportamental da jornada e <strong>priorização geográfica</strong> de investimento para aumentar qualificação de tráfego e taxa de conversão.",
         "Condução de ciclos comparativos de performance e relatórios executivos para tomada de decisão junto às lideranças."
       ],
@@ -86,8 +86,8 @@
         "Planejamento Tático-Operacional",
         "Execução Orçamentária",
         "Google Ads e Meta Ads",
-        "Eficiência de Funil",
-        "Otimização de ROAS",
+        "Eficiência de Funil (MQL e SQL)",
+        "ROI, ROAS, CPR e CPL",
         "Marketing Analytics"
       ],
       "p3.meta": "H8 Brasil | Coordenadora de Projetos, Operações e Marketing Digital | 2023 a 2026",
@@ -144,7 +144,7 @@
         "Estruturar o ciclo completo de projetos digitais (aquisição, inbound marketing e implantação web) com previsibilidade de entrega, redução do custo por lead e expansão sustentável de receita.",
       "p5.bullets": [
         "Coordenação de equipe de 10 profissionais na entrega ponta a ponta de projetos de <strong>comunicação digital e implantação web</strong> (briefing, cronograma, execução, <strong>homologação e lançamento</strong>).",
-        "Liderança de projetos de <strong>aquisição de leads</strong>, mídia paga e <strong>inbound marketing</strong> para contas B2B e B2C.",
+        "Liderança de projetos de <strong>aquisição e qualificação de leads (MQL e SQL)</strong>, mídia paga e <strong>inbound marketing</strong> para contas B2B e B2C, com foco em <strong>CPL, CPR e ROI</strong>.",
         "Consolidação de relatórios executivos com dados financeiros, operacionais e de marketing para <strong>controle orçamentário</strong> e viabilidade de expansão."
       ],
       "p5.r1": "crescimento médio em leads qualificados",
@@ -191,7 +191,7 @@
         "Mídia paga (Meta Ads e Google Ads) e estratégias orgânicas",
         "Jornada completa do usuário (atração, conversão, engajamento, permanência e conclusão)",
         "SEO, Inbound Marketing, Branding e gestão de conteúdo",
-        "Testes A/B, otimização de funil, CPL e ROAS"
+        "Testes A/B, otimização de funil (MQL e SQL), LTV, ROI, ROAS, CPR e CPL"
       ],
       "skills.c3Title": "Martech, CRM e Automação",
       "skills.c3List": [
@@ -293,7 +293,7 @@
         "End-to-end ownership of <strong>scope</strong>, <strong>schedule</strong>, <strong>functional UAT</strong>, and production rollout of the omnichannel architecture.",
         "Technical supervision of communication, rollout, and tech teams integrating <strong>WhatsApp Business</strong>, web, <strong>Zoho CRM</strong>, and ERPs.",
         "Design of <strong>audience segmentation</strong>, <strong>mass messaging campaigns</strong>, behavioral triggers, and data-driven <strong>automated workflows</strong>.",
-        "Continuous monitoring of journey barriers and <strong>performance KPIs</strong> for rapid adjustments and churn reduction."
+        "Continuous monitoring of journey barriers and <strong>performance KPIs</strong> to expand retention, increase <strong>LTV</strong>, and reduce churn."
       ],
       "p1.r1": "reduction in customer response wait time",
       "p1.r2": "reduction in customer churn",
@@ -313,8 +313,8 @@
       "p2.obj":
         "Reallocate budget across paid and organic channels and model the end-to-end acquisition and conversion journey to expand annual revenue and closed contracts with stronger return on ad spend (ROAS).",
       "p2.bullets": [
-        "Annual <strong>tactical-operational planning</strong>, funnel targets, and integrated <strong>budget execution</strong> across marketing, sales, and operations.",
-        "Coordination of omnichannel performance analyses across <strong>Google Ads</strong>, <strong>Meta Ads</strong>, organic traffic, referrals, and offline media for smarter budget allocation.",
+        "Annual <strong>tactical-operational planning</strong>, funnel targets (<strong>MQL and SQL</strong>), and integrated <strong>budget execution</strong> across marketing, sales, and operations.",
+        "Coordination of omnichannel performance analyses across <strong>Google Ads</strong>, <strong>Meta Ads</strong>, organic traffic, referrals, and offline media to maximize <strong>ROI, ROAS, CPR, and CPL</strong>.",
         "Behavioral journey modeling and <strong>geographic investment prioritization</strong> to elevate traffic qualification and conversion rates.",
         "Comparative performance review cycles and executive reporting to support leadership decision-making."
       ],
@@ -326,8 +326,8 @@
         "Tactical-Operational Planning",
         "Budget Execution",
         "Google Ads and Meta Ads",
-        "Funnel Efficiency",
-        "ROAS Optimization",
+        "Funnel Efficiency (MQL and SQL)",
+        "ROI, ROAS, CPR and CPL",
         "Marketing Analytics"
       ],
       "p3.meta": "H8 Brasil | Project, Operations and Digital Marketing Coordinator | 2023 to 2026",
@@ -384,7 +384,7 @@
         "Structure end-to-end delivery for digital projects (acquisition, inbound marketing, and web rollouts) with delivery predictability, lower cost per lead, and sustainable revenue expansion.",
       "p5.bullets": [
         "Coordination of a 10-person team delivering <strong>digital communication and web rollout projects</strong> end to end (briefing, schedule, execution, <strong>QA validation, and Go-Live</strong>).",
-        "Leadership of <strong>lead acquisition</strong>, paid media, and <strong>inbound marketing</strong> projects for B2B and B2C accounts.",
+        "Leadership of <strong>lead acquisition and qualification (MQL and SQL)</strong>, paid media, and <strong>inbound marketing</strong> projects for B2B and B2C accounts, focused on <strong>CPL, CPR, and ROI</strong>.",
         "Executive reporting consolidating financial, operational, and marketing data for <strong>budget control</strong> and expansion feasibility."
       ],
       "p5.r1": "average growth in qualified leads",
@@ -431,7 +431,7 @@
         "Paid media (Meta Ads and Google Ads) and organic strategies",
         "Full user journey (acquisition, conversion, engagement, retention, and completion)",
         "SEO, Inbound Marketing, Branding, and content management",
-        "A/B testing, funnel optimization, CPL, and ROAS"
+        "A/B testing, funnel optimization (MQL and SQL), LTV, ROI, ROAS, CPR, and CPL"
       ],
       "skills.c3Title": "Martech, CRM and Automation",
       "skills.c3List": [
