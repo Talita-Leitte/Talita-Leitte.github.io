@@ -143,7 +143,7 @@
       "p5.obj":
         "Estruturar o ciclo completo de projetos digitais (aquisição, inbound marketing e implantação web) com previsibilidade de entrega, redução do custo por lead e expansão sustentável de receita.",
       "p5.bullets": [
-        "Coordenação de equipe de 5 profissionais na entrega ponta a ponta de projetos de <strong>comunicação digital e implantação web</strong> (briefing, cronograma, execução, <strong>homologação e lançamento</strong>).",
+        "Coordenação de equipe de 10 profissionais na entrega ponta a ponta de projetos de <strong>comunicação digital e implantação web</strong> (briefing, cronograma, execução, <strong>homologação e lançamento</strong>).",
         "Liderança de projetos de <strong>aquisição de leads</strong>, mídia paga e <strong>inbound marketing</strong> para contas B2B e B2C.",
         "Consolidação de relatórios executivos com dados financeiros, operacionais e de marketing para <strong>controle orçamentário</strong> e viabilidade de expansão."
       ],
@@ -384,7 +384,7 @@
       "p5.obj":
         "Structure end-to-end delivery for digital projects (acquisition, inbound marketing, and web rollouts) with delivery predictability, lower cost per lead, and sustainable revenue expansion.",
       "p5.bullets": [
-        "Coordination of a 5-person team delivering <strong>digital communication and web rollout projects</strong> end to end (briefing, schedule, execution, <strong>QA validation, and Go-Live</strong>).",
+        "Coordination of a 10-person team delivering <strong>digital communication and web rollout projects</strong> end to end (briefing, schedule, execution, <strong>QA validation, and Go-Live</strong>).",
         "Leadership of <strong>lead acquisition</strong>, paid media, and <strong>inbound marketing</strong> projects for B2B and B2C accounts.",
         "Executive reporting consolidating financial, operational, and marketing data for <strong>budget control</strong> and expansion feasibility."
       ],
