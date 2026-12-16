@@ -28,7 +28,7 @@
       "hero.asideK2": "Frentes principais",
       "hero.asideV2": "Planos de Trabalho, Orçamento, Riscos, Jornada Omnichannel, WhatsApp, CRM e Dados",
       "hero.asideK3": "Formação recente",
-      "hero.asideV3": "MBA FGV (2025), Pós Big Data e Marketing Intelligence PUC-PR (2024) e MBA FIA (2023)",
+      "hero.asideV3": "MBA FGV (2025), Pós-graduação em Big Data e Marketing Intelligence (PUC-PR, 2024) e MBA FIA (2023)",
       "metrics.m1": "em faturamento anual e +40,9% em contratos com eficiência de funil",
       "metrics.m2": "no tempo de espera e -60% no churn com jornadas em WhatsApp e CRM",
       "metrics.m3": "em despesas operacionais (OpEx) integrando 22 sistemas e 80% de BI",
