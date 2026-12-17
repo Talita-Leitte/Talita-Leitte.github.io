@@ -4,14 +4,100 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Talita Leite Silva | Portfólio de Projetos de Comunicação, Marketing Digital e Martech</title>
-  <meta name="description" content="Mais de 10 anos liderando projetos de comunicação, marketing digital, Martech, CRM, automação de WhatsApp, BI e IA aplicada com foco em governança, orçamento e ROI.">
+  <meta name="description" content="Estudos de caso de projetos de comunicação, marketing digital, Martech, CRM, automação de WhatsApp e BI: diagnóstico, fases do ciclo de vida, governança, entregáveis e resultados.">
   <meta property="og:title" content="Talita Leite Silva | Portfólio de Projetos de Comunicação, Marketing Digital e Martech">
-  <meta property="og:description" content="Coordenação de projetos aplicada a comunicação, marketing digital, Martech, CRM, WhatsApp, dados e IA.">
+  <meta property="og:description" content="Estudos de caso mostrando como cada projeto foi estruturado, governado e entregue de ponta a ponta.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=20261212c">
+  <style>
+    .case-phases-title {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      margin: 0 0 10px 0;
+    }
+    .case-phases {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0 0 20px 0;
+      padding: 14px;
+      background: #f5f7fa;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+    }
+    .phase-step {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--navy);
+      border-radius: 6px;
+      padding: 10px 12px;
+    }
+    .phase-step.is-mid {
+      border-top-color: var(--pine);
+    }
+    .phase-num {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--pine);
+      margin-bottom: 3px;
+    }
+    .phase-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+      line-height: 1.25;
+    }
+    .phase-desc {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .deliverables-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--pine);
+      border-radius: 6px;
+    }
+    .deliverables-box h4 {
+      margin: 0 0 6px 0;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--pine);
+    }
+    .deliverables-box p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--ink);
+      line-height: 1.48;
+    }
+    @media (max-width: 900px) {
+      .case-phases {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 560px) {
+      .case-phases {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#conteudo" data-i18n="skip">Ir para o conteúdo principal</a>
@@ -26,7 +112,7 @@
       </a>
 
       <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#projetos" data-i18n="nav.projects">Estudos de Caso</a>
         <a href="#trajetoria" data-i18n="nav.experience">Trajetória</a>
         <a href="#competencias" data-i18n="nav.skills">Competências</a>
         <a href="#contato" data-i18n="nav.contact">Contato</a>
@@ -46,7 +132,7 @@
 
     <div id="mobile-nav" class="mobile-nav" hidden>
       <div class="container mobile-nav-inner">
-        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#projetos" data-i18n="nav.projects">Estudos de Caso</a>
         <a href="#trajetoria" data-i18n="nav.experience">Trajetória</a>
         <a href="#competencias" data-i18n="nav.skills">Competências</a>
         <a href="#contato" data-i18n="nav.contact">Contato</a>
@@ -60,14 +146,14 @@
       <div class="hero-pattern" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-content">
-          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Portfólio Executivo de Projetos</p>
+          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Portfólio Executivo de Projetos | Estudos de Caso</p>
           <h1 class="hero-title">Talita Leite Silva</h1>
           <p class="hero-role" data-i18n="hero.role">Coordenadora de Projetos | Comunicação, Marketing Digital e Martech</p>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">Planejamento Tático-Operacional | Governança e Orçamento | CRM, WhatsApp e Automação | BI e IA Aplicada</p>
-          <p class="hero-lead" data-i18n="hero.lead">Mais de 10 anos coordenando projetos de ponta a ponta na interseção entre gestão (planos de trabalho, cronogramas, execução orçamentária, gestão de riscos e governança), comunicação estratégica, marketing digital e tecnologias para marketing (Martech). Experiência comprovada na liderança de squads multidisciplinares, implantação de CRM e jornadas automatizadas em WhatsApp Business, integração de 22 sistemas, Business Intelligence e IA aplicada para escalar conversão, retenção e eficiência operacional.</p>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Estruturação de Projetos | Ciclos e Governança Híbrida | CRM, WhatsApp e Automação | BI e Performance</p>
+          <p class="hero-lead" data-i18n="hero.lead">Mais de 10 anos estruturando e conduzindo projetos de ponta a ponta em comunicação, marketing digital e tecnologias para marketing (Martech). Este portfólio detalha a estruturação de 5 projetos: o cenário inicial, as 4 fases do ciclo de vida de cada projeto, os ritos de governança, os entregáveis construídos e o impacto mensurado no negócio.</p>
 
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#projetos" data-i18n="hero.ctaProjects">Ver projetos</a>
+            <a class="btn btn-primary" href="#projetos" data-i18n="hero.ctaProjects">Explorar estudos de caso</a>
             <a class="btn btn-secondary" href="../portfolio-marketing-pt.pdf" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaPdf" data-pdf-link>Baixar / Ver Portfólio em PDF</a>
             <a class="btn btn-ghost" href="https://www.linkedin.com/in/talitaleite" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaLinkedin">LinkedIn</a>
           </div>
@@ -75,17 +161,17 @@
 
         <aside class="hero-aside" aria-label="Resumo de posicionamento">
           <div class="aside-card">
-            <p class="aside-label" data-i18n="hero.asideLabel">Atuação executiva</p>
-            <h2 class="aside-name" data-i18n="hero.asideTitle">Projetos de Marketing e Martech</h2>
+            <p class="aside-label" data-i18n="hero.asideLabel">Como eu conduzo projetos</p>
+            <h2 class="aside-name" data-i18n="hero.asideTitle">Método, Ciclo e Entrega</h2>
             <p class="aside-location" data-i18n="hero.location">São Paulo, Brasil</p>
             <dl class="aside-facts">
               <div>
-                <dt data-i18n="hero.asideK1">Experiência</dt>
-                <dd data-i18n="hero.asideV1">10+ anos em Coordenação de Projetos, Comunicação Digital, Martech, CRM, BI e IA</dd>
+                <dt data-i18n="hero.asideK1">Arquitetura de gestão</dt>
+                <dd data-i18n="hero.asideV1">Gestão híbrida: governança PMBOK (escopo, orçamento e riscos), ciclos Scrum, fluxo Kanban e OKRs</dd>
               </div>
               <div>
-                <dt data-i18n="hero.asideK2">Frentes principais</dt>
-                <dd data-i18n="hero.asideV2">Planos de Trabalho, Orçamento, Riscos, Jornada Omnichannel, WhatsApp, CRM e Dados</dd>
+                <dt data-i18n="hero.asideK2">Domínio de negócio</dt>
+                <dd data-i18n="hero.asideV2">Comunicação, mídia paga e orgânica, jornada do usuário, CRM, WhatsApp Business, BI e Martech</dd>
               </div>
               <div>
                 <dt data-i18n="hero.asideK3">Formação recente</dt>
@@ -101,15 +187,15 @@
         <div class="impact-strip" aria-label="Números de impacto">
           <div class="impact-item">
             <span class="impact-value">+51,5%</span>
-            <span class="impact-label" data-i18n="metrics.m1">em faturamento anual e +40,9% em contratos com eficiência de funil</span>
+            <span class="impact-label" data-i18n="metrics.m1">em faturamento anual e +40,9% em contratos com reestruturação de funil</span>
           </div>
           <div class="impact-item">
             <span class="impact-value">-90%</span>
-            <span class="impact-label" data-i18n="metrics.m2">no tempo de espera e -60% no churn com jornadas em WhatsApp e CRM</span>
+            <span class="impact-label" data-i18n="metrics.m2">no tempo de espera e -60% no churn com projeto de WhatsApp e CRM</span>
           </div>
           <div class="impact-item">
             <span class="impact-value">-50%</span>
-            <span class="impact-label" data-i18n="metrics.m3">em despesas operacionais (OpEx) integrando 22 sistemas e 80% de BI</span>
+            <span class="impact-label" data-i18n="metrics.m3">em OpEx integrando 22 sistemas e automatizando 80% dos relatórios em BI</span>
           </div>
           <div class="impact-item">
             <span class="impact-value">+42%</span>
@@ -119,16 +205,16 @@
       </div>
     </section>
 
-    <!-- PROJETOS -->
+    <!-- ESTUDOS DE CASO -->
     <section id="projetos" class="section">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-kicker" data-i18n="projects.kicker">Portfólio de projetos</p>
-            <h2 class="section-title" data-i18n="projects.title">Projetos de comunicação, marketing digital e Martech com resultado mensurável</h2>
-            <p class="section-desc" data-i18n="projects.desc">Iniciativas conduzidas de ponta a ponta com método de gestão de projetos (escopo, cronograma, execução orçamentária, gestão de riscos e governança), integrando estratégias digitais, automação de relacionamento, dados e tecnologias para marketing.</p>
+            <p class="section-kicker" data-i18n="projects.kicker">Estudos de caso</p>
+            <h2 class="section-title" data-i18n="projects.title">Como cada projeto foi estruturado, conduzido e entregue</h2>
+            <p class="section-desc" data-i18n="projects.desc">Cada estudo de caso apresenta o diagnóstico inicial, o ciclo do projeto em 4 fases, os mecanismos de governança e gestão de riscos aplicados, os entregáveis construídos e os resultados medidos.</p>
           </div>
-          <div class="filter-bar" role="group" aria-label="Filtrar projetos">
+          <div class="filter-bar" role="group" aria-label="Filtrar estudos de caso">
             <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="projects.filterAll">Todos (5)</button>
             <button type="button" class="filter-btn" data-filter="martech" data-i18n="projects.filterMartech">Martech, CRM e BI</button>
             <button type="button" class="filter-btn" data-filter="growth" data-i18n="projects.filterGrowth">Jornada e Performance</button>
@@ -137,29 +223,57 @@
         </div>
 
         <div class="project-list">
-          <!-- Projeto 01 -->
+          <!-- Case 01 -->
           <article class="project-card" data-category="martech">
             <header class="project-header">
               <div>
-                <p class="project-meta" data-i18n="p1.meta">H8 Brasil | Coordenadora de Projetos, Operações e Marketing Digital | 2023 a 2026</p>
-                <h3 class="project-title" data-i18n="p1.title">Projeto de Implantação de CRM e Jornadas Automatizadas em WhatsApp Business</h3>
+                <p class="project-meta" data-i18n="p1.meta">Case 01 | H8 Brasil | Squad multidisciplinar de 15 profissionais | 2023 a 2026</p>
+                <h3 class="project-title" data-i18n="p1.title">Implantação de CRM e Jornadas Automatizadas em WhatsApp Business</h3>
               </div>
               <span class="project-tag-cat" data-i18n="p1.badge">Martech, CRM e Automação</span>
             </header>
+
+            <p class="case-phases-title" data-i18n="labels.cycle">Ciclo de vida e estruturação do projeto</p>
+            <div class="case-phases" data-i18n-phases="p1.phases">
+              <div class="phase-step">
+                <span class="phase-num">Fase 1</span>
+                <span class="phase-name">Diagnóstico e Escopo</span>
+                <span class="phase-desc">Mapeamento de gargalos na jornada, definição de requisitos com áreas usuárias, matriz de riscos e plano de trabalho.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 2</span>
+                <span class="phase-name">Arquitetura e Fluxos</span>
+                <span class="phase-desc">Desenho das réguas de relacionamento, segmentação de bases, gatilhos comportamentais e integrações entre WhatsApp, web e Zoho CRM.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 3</span>
+                <span class="phase-name">Implantação em Ciclos</span>
+                <span class="phase-desc">Sprints técnicos de integração com ERPs e canais de mensageria, validação de disparos em massa e controle semanal de cronograma.</span>
+              </div>
+              <div class="phase-step">
+                <span class="phase-num">Fase 4</span>
+                <span class="phase-name">UAT, Go-Live e SLA</span>
+                <span class="phase-desc">Homologação funcional com equipes, gestão de mudanças, entrada em produção assistida e monitoramento contínuo de SLA e retenção.</span>
+              </div>
+            </div>
+
             <div class="project-body">
               <div class="project-narrative">
-                <h4 data-i18n="labels.objective">Objetivo do projeto</h4>
-                <p data-i18n="p1.obj">Estruturar e implantar uma operação omnichannel integrada para eliminar barreiras na jornada do usuário, acelerar respostas e sustentar réguas automatizadas de relacionamento e retenção com rastreabilidade.</p>
-                <h4 data-i18n="labels.role">Atuação na coordenação do projeto</h4>
+                <h4 data-i18n="labels.scenario">Cenário e desafio inicial</h4>
+                <p data-i18n="p1.obj">O atendimento e o relacionamento com clientes aconteciam de forma manual e fragmentada entre canais, gerando filas longas, falta de histórico no CRM, perda de oportunidades e aumento de cancelamentos.</p>
+                <h4 data-i18n="labels.governance">Governança e decisões de projeto</h4>
                 <ul class="clean-list" data-i18n-list="p1.bullets">
-                  <li>Condução ponta a ponta (<strong>E2E</strong>) do <strong>plano de trabalho</strong>, <strong>escopo</strong>, <strong>cronograma</strong>, <strong>cumprimento de prazos</strong>, <strong>gestão de riscos e mudanças</strong>, <strong>homologação funcional (UAT)</strong> e <strong>Go-Live</strong>.</li>
-                  <li>Supervisão técnica de <strong>squad multidisciplinar de 15 profissionais</strong> (comunicação, implantação e tecnologia) na integração entre <strong>WhatsApp Business</strong>, web, <strong>Zoho CRM</strong> e ERPs.</li>
-                  <li>Estruturação de <strong>segmentação de bases</strong>, <strong>campanhas de disparo em massa</strong>, gatilhos comportamentais e <strong>fluxos automatizados</strong> com controle de <strong>SLA</strong> e rastreabilidade.</li>
-                  <li>Monitoramento contínuo de barreiras na jornada e <strong>indicadores de desempenho</strong> para ampliar retenção, <strong>LTV</strong> e reduzir perda de clientes.</li>
+                  <li><strong>Controle de escopo e fases:</strong> dividi a implantação em entregas incrementais para colocar fluxos críticos em produção sem interromper o atendimento ativo.</li>
+                  <li><strong>Supervisão técnica sem silos:</strong> alinhei comunicação, operação e desenvolvimento em ritos semanais com critérios objetivos de aceite antes de cada liberação.</li>
+                  <li><strong>Gestão de riscos e mudanças:</strong> criei rotina de validação das bases, regras de disparo e acompanhamento de barreiras na jornada para proteger retenção e <strong>LTV</strong>.</li>
                 </ul>
+                <div class="deliverables-box">
+                  <h4 data-i18n="labels.deliverables">Entregáveis que ficaram na operação</h4>
+                  <p data-i18n="p1.deliv">Arquitetura omnichannel integrada (WhatsApp Business, web, Zoho CRM e ERPs), réguas automatizadas segmentadas, playbook de operação e painel de SLA e retenção.</p>
+                </div>
               </div>
               <div class="project-results">
-                <h4 data-i18n="labels.results">Resultados medidos</h4>
+                <h4 data-i18n="labels.results">Impacto medido</h4>
                 <div class="kpi-pair">
                   <div class="kpi-box">
                     <span class="kpi-num">-90%</span>
@@ -169,43 +283,74 @@
                     <span class="kpi-num">-60%</span>
                     <span class="kpi-text" data-i18n="p1.r2">redução no churn de clientes</span>
                   </div>
+                  <div class="kpi-box">
+                    <span class="kpi-num">-67%</span>
+                    <span class="kpi-text" data-i18n="p1.r3">demanda por desenvolvimento customizado de CRM</span>
+                  </div>
                 </div>
-                <p class="result-note" data-i18n="p1.note">Entrega adicional: redução de 67% na demanda por desenvolvimentos customizados de CRM com governança centralizada dos fluxos.</p>
                 <div class="tag-row" data-i18n-tags="p1.tags" aria-label="Competências aplicadas">
-                  <span class="chip">Coordenação de Projetos E2E</span>
+                  <span class="chip">Ciclo E2E</span>
+                  <span class="chip">UAT e Go-Live</span>
                   <span class="chip">WhatsApp Business</span>
-                  <span class="chip">CRM e Réguas</span>
-                  <span class="chip">Disparos em Massa</span>
-                  <span class="chip">Fluxos Automatizados</span>
-                  <span class="chip">Martech</span>
+                  <span class="chip">Zoho CRM</span>
+                  <span class="chip">Gestão de Mudanças</span>
+                  <span class="chip">SLA e LTV</span>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 02 -->
+          <!-- Case 02 -->
           <article class="project-card" data-category="growth">
             <header class="project-header">
               <div>
-                <p class="project-meta" data-i18n="p2.meta">H8 Brasil | Coordenadora de Projetos, Operações e Marketing Digital | 2023 a 2026</p>
-                <h3 class="project-title" data-i18n="p2.title">Projeto de Reestruturação Omnichannel, Execução Orçamentária e Eficiência de Funil</h3>
+                <p class="project-meta" data-i18n="p2.meta">Case 02 | H8 Brasil | Planejamento anual e ciclos trimestrais | 2023 a 2026</p>
+                <h3 class="project-title" data-i18n="p2.title">Reestruturação Omnichannel, Execução Orçamentária e Eficiência de Funil</h3>
               </div>
               <span class="project-tag-cat" data-i18n="p2.badge">Jornada e Performance</span>
             </header>
+
+            <p class="case-phases-title" data-i18n="labels.cycle">Ciclo de vida e estruturação do projeto</p>
+            <div class="case-phases" data-i18n-phases="p2.phases">
+              <div class="phase-step">
+                <span class="phase-num">Fase 1</span>
+                <span class="phase-name">Auditoria de Funil e Verba</span>
+                <span class="phase-desc">Cruzamento histórico de investimento e conversão entre Google Ads, Meta Ads, orgânico, indicações e mídia offline.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 2</span>
+                <span class="phase-name">Plano Tático e Metas</span>
+                <span class="phase-desc">Definição do plano de trabalho anual, metas por etapa do funil (MQL e SQL), orçamento por praça e critérios de ROI e ROAS.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 3</span>
+                <span class="phase-name">Realocação em Ciclos</span>
+                <span class="phase-desc">Execução de testes comparativos e redistribuição progressiva de verba priorizando regiões e canais de menor CAC e CPL.</span>
+              </div>
+              <div class="phase-step">
+                <span class="phase-num">Fase 4</span>
+                <span class="phase-name">Governança e Escala</span>
+                <span class="phase-desc">Ritos mensais com marketing, vendas e diretoria via status reports executivos para ajustar rotas e escalar o que gerava margem.</span>
+              </div>
+            </div>
+
             <div class="project-body">
               <div class="project-narrative">
-                <h4 data-i18n="labels.objective">Objetivo do projeto</h4>
-                <p data-i18n="p2.obj">Reorganizar a alocação de orçamento entre canais pagos e orgânicos e modelar a jornada completa de aquisição e conversão para ampliar faturamento e contratos fechados com maior retorno sobre investimento (ROAS).</p>
-                <h4 data-i18n="labels.role">Atuação na coordenação do projeto</h4>
+                <h4 data-i18n="labels.scenario">Cenário e desafio inicial</h4>
+                <p data-i18n="p2.obj">O orçamento de mídia era distribuído sem visão integrada da jornada até o fechamento de contrato, gerando volume de leads pouco qualificados e retorno desigual entre canais e regiões.</p>
+                <h4 data-i18n="labels.governance">Governança e decisões de projeto</h4>
                 <ul class="clean-list" data-i18n-list="p2.bullets">
-                  <li>Elaboração do <strong>planejamento tático-operacional</strong> anual, <strong>planos de trabalho</strong>, <strong>escopo</strong>, <strong>cronograma</strong>, metas de funil (<strong>MQL e SQL</strong>) e <strong>execução orçamentária (budget)</strong> integrada entre marketing, vendas e operações.</li>
-                  <li>Coordenação de análises omnichannel envolvendo <strong>Google Ads</strong>, <strong>Meta Ads</strong>, tráfego orgânico, indicações e mídia offline com <strong>gestão de riscos de verba</strong> para maximização de <strong>ROI, ROAS, CAC, CPR e CPL</strong>.</li>
-                  <li>Modelagem comportamental da jornada e <strong>alocação estratégica de recursos</strong> com priorização geográfica para aumentar qualificação de tráfego e taxa de conversão.</li>
-                  <li>Condução de <strong>governança por OKRs e KPIs</strong>, ciclos comparativos de performance e <strong>status reports executivos</strong> para tomada de decisão junto às lideranças.</li>
+                  <li><strong>Gestão de riscos de verba:</strong> estabeleci limites de desvio de <strong>CAC, CPR e CPL</strong> com revisões periódicas para realocar orçamento antes de desperdiçar investimento.</li>
+                  <li><strong>Alinhamento entre áreas:</strong> conectei os indicadores de marketing (<strong>MQL</strong>) aos critérios de vendas (<strong>SQL</strong> e contratos fechados) em um único comitê de acompanhamento.</li>
+                  <li><strong>Priorização orientada a dados:</strong> modelei o comportamento da jornada por região para concentrar recursos onde o <strong>ROI e ROAS</strong> eram comprovadamente maiores.</li>
                 </ul>
+                <div class="deliverables-box">
+                  <h4 data-i18n="labels.deliverables">Entregáveis que ficaram na operação</h4>
+                  <p data-i18n="p2.deliv">Plano tático-operacional anual, matriz de alocação orçamentária por canal e região, modelo de acompanhamento MQL/SQL e rito mensal de status report executivo.</p>
+                </div>
               </div>
               <div class="project-results">
-                <h4 data-i18n="labels.results">Resultados medidos</h4>
+                <h4 data-i18n="labels.results">Impacto medido</h4>
                 <div class="kpi-pair">
                   <div class="kpi-box">
                     <span class="kpi-num">+51,5%</span>
@@ -213,7 +358,7 @@
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">+40,9%</span>
-                    <span class="kpi-text" data-i18n="p2.r2">evolução nos contratos fechados com menor volume de leads</span>
+                    <span class="kpi-text" data-i18n="p2.r2">contratos fechados mesmo com menor volume de leads</span>
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">+63,3%</span>
@@ -225,40 +370,67 @@
                   </div>
                 </div>
                 <div class="tag-row" data-i18n-tags="p2.tags" aria-label="Competências aplicadas">
-                  <span class="chip">Planejamento Tático-Operacional</span>
+                  <span class="chip">Plano Tático-Operacional</span>
                   <span class="chip">Execução Orçamentária</span>
-                  <span class="chip">Google Ads e Meta Ads</span>
-                  <span class="chip">Eficiência de Funil (MQL e SQL)</span>
+                  <span class="chip">MQL e SQL</span>
                   <span class="chip">ROI, ROAS, CAC, CPR e CPL</span>
-                  <span class="chip">Marketing Analytics</span>
+                  <span class="chip">Status Reports</span>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 03 -->
+          <!-- Case 03 -->
           <article class="project-card" data-category="martech">
             <header class="project-header">
               <div>
-                <p class="project-meta" data-i18n="p3.meta">H8 Brasil | Coordenadora de Projetos, Operações e Marketing Digital | 2023 a 2026</p>
-                <h3 class="project-title" data-i18n="p3.title">Projeto de Governança de Marketing Intelligence, BI e Integração de Operações</h3>
+                <p class="project-meta" data-i18n="p3.meta">Case 03 | H8 Brasil | Squad multidisciplinar de 15 profissionais | 2023 a 2026</p>
+                <h3 class="project-title" data-i18n="p3.title">Governança de Marketing Intelligence, BI e Integração de Operações</h3>
               </div>
               <span class="project-tag-cat" data-i18n="p3.badge">Martech, Dados e BI</span>
             </header>
+
+            <p class="case-phases-title" data-i18n="labels.cycle">Ciclo de vida e estruturação do projeto</p>
+            <div class="case-phases" data-i18n-phases="p3.phases">
+              <div class="phase-step">
+                <span class="phase-num">Fase 1</span>
+                <span class="phase-name">Inventário e Dependências</span>
+                <span class="phase-desc">Levantamento de 22 ferramentas desconectadas, 29 processos críticos, gargalos de retrabalho e mapa de dependências técnicas.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 2</span>
+                <span class="phase-name">PMO e Gestão Híbrida</span>
+                <span class="phase-desc">Estruturação do roadmap em gestão híbrida: governança PMBOK para orçamento e riscos, Scrum para integrações e Kanban para fluxo contínuo.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 3</span>
+                <span class="phase-name">Integração e Automação</span>
+                <span class="phase-desc">Conexão via APIs REST, webhooks e MCP com automação de relatórios em BI e rotinas operacionais com IA aplicada.</span>
+              </div>
+              <div class="phase-step">
+                <span class="phase-num">Fase 4</span>
+                <span class="phase-name">Operação em Painel Único</span>
+                <span class="phase-desc">Adoção pelos squads e lideranças com indicadores de SLA, Lead Time e alertas preventivos de desvio de prazo ou custo.</span>
+              </div>
+            </div>
+
             <div class="project-body">
               <div class="project-narrative">
-                <h4 data-i18n="labels.objective">Objetivo do projeto</h4>
-                <p data-i18n="p3.obj">Eliminar silos de informação entre marketing, comercial e tecnologia, unificando dados de campanhas, CRM e operações em um painel central de BI para antecipar riscos e reduzir custos operacionais.</p>
-                <h4 data-i18n="labels.role">Atuação na coordenação do projeto</h4>
+                <h4 data-i18n="labels.scenario">Cenário e desafio inicial</h4>
+                <p data-i18n="p3.obj">Marketing, vendas, dados e tecnologia operavam em ferramentas isoladas, exigindo horas semanais de consolidação manual de planilhas e atrasando a identificação de riscos e desvios de projeto.</p>
+                <h4 data-i18n="labels.governance">Governança e decisões de projeto</h4>
                 <ul class="clean-list" data-i18n-list="p3.bullets">
-                  <li>Coordenação de <strong>squad multidisciplinar de 15 profissionais</strong> (comunicação, marketing, dados e tecnologia) em <strong>gestão híbrida (governança PMBOK, ciclos Scrum, fluxo Kanban e OKRs)</strong> com gestão de roadmap, backlog, cronogramas e KPIs.</li>
-                  <li>Integração de <strong>22 sistemas e 29 processos</strong> via <strong>APIs REST</strong>, <strong>webhooks</strong> e servidores <strong>MCP</strong>, conectando ferramentas de mídia, mensageria e gestão.</li>
-                  <li>Estruturação de <strong>governança de PMO</strong> e painéis de <strong>indicadores de desempenho, SLA e BI</strong> para <strong>gestão e antecipação de riscos</strong>, redução de <strong>Lead Time</strong> e articulação com áreas internas, parceiros e fornecedores.</li>
-                  <li>Aplicação de <strong>automação e IA</strong> em produção para eliminar rotinas manuais de consolidação de relatórios.</li>
+                  <li><strong>Priorização por impacto em OpEx:</strong> ordenei o backlog conectando primeiro os processos de maior retrabalho manual para gerar ganho financeiro rápido.</li>
+                  <li><strong>Cadência híbrida na prática:</strong> combinei OKRs trimestrais, sprints quinzenais para entregas técnicas e quadro Kanban para demandas contínuas, medindo <strong>Lead Time</strong> e capacidade.</li>
+                  <li><strong>Antecipação de riscos:</strong> os painéis passaram a sinalizar desvios de SLA e gargalos de fornecedores antes de virarem atrasos no cronograma.</li>
                 </ul>
+                <div class="deliverables-box">
+                  <h4 data-i18n="labels.deliverables">Entregáveis que ficaram na operação</h4>
+                  <p data-i18n="p3.deliv">Painel unificado de BI e governança de PMO conectando 22 sistemas e 29 processos, relatórios gerenciais automatizados e rito de gestão híbrida documentado.</p>
+                </div>
               </div>
               <div class="project-results">
-                <h4 data-i18n="labels.results">Resultados medidos</h4>
+                <h4 data-i18n="labels.results">Impacto medido</h4>
                 <div class="kpi-pair">
                   <div class="kpi-box">
                     <span class="kpi-num">22 | 29</span>
@@ -266,7 +438,7 @@
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">80%</span>
-                    <span class="kpi-text" data-i18n="p3.r2">dos relatórios gerenciais e de performance automatizados</span>
+                    <span class="kpi-text" data-i18n="p3.r2">dos relatórios gerenciais automatizados em BI</span>
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">+50%</span>
@@ -274,49 +446,75 @@
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">-50%</span>
-                    <span class="kpi-text" data-i18n="p3.r4">redução nas despesas operacionais (OpEx)</span>
+                    <span class="kpi-text" data-i18n="p3.r4">redução em OpEx e -70% em tarefas manuais</span>
                   </div>
                 </div>
-                <p class="result-note" data-i18n="p3.note">Impacto adicional: redução de 70% em tarefas manuais repetitivas na rotina dos squads.</p>
                 <div class="tag-row" data-i18n-tags="p3.tags" aria-label="Competências aplicadas">
-                  <span class="chip">Marketing Intelligence</span>
-                  <span class="chip">Business Intelligence (BI)</span>
+                  <span class="chip">Governança de PMO</span>
+                  <span class="chip">Gestão Híbrida</span>
+                  <span class="chip">Lead Time e SLA</span>
                   <span class="chip">APIs REST e Webhooks</span>
-                  <span class="chip">Gestão de Riscos</span>
-                  <span class="chip">IA Aplicada e AI Ops</span>
-                  <span class="chip">Squads Multidisciplinares</span>
+                  <span class="chip">Business Intelligence</span>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 04 -->
+          <!-- Case 04 -->
           <article class="project-card" data-category="pmo">
             <header class="project-header">
               <div>
-                <p class="project-meta" data-i18n="p4.meta">Eu Faço Seu Marketing | Coordenadora de Projetos e Marketing | 2020 a 2023</p>
+                <p class="project-meta" data-i18n="p4.meta">Case 04 | Eu Faço Seu Marketing | Squads de 7 a 10 profissionais | 2020 a 2023</p>
                 <h3 class="project-title" data-i18n="p4.title">Governança de Portfólio de Projetos de Comunicação e Marketing (OKRs e Ágil)</h3>
               </div>
               <span class="project-tag-cat" data-i18n="p4.badge">Governança e Portfólio</span>
             </header>
+
+            <p class="case-phases-title" data-i18n="labels.cycle">Ciclo de vida e estruturação do projeto</p>
+            <div class="case-phases" data-i18n-phases="p4.phases">
+              <div class="phase-step">
+                <span class="phase-num">Fase 1</span>
+                <span class="phase-name">Diagnóstico do Portfólio</span>
+                <span class="phase-desc">Mapeamento de prazos atrasados, sobrecarga de equipe, escopos sem formalização e causas de cancelamento em contas B2B e B2C.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 2</span>
+                <span class="phase-name">Padronização e PMO</span>
+                <span class="phase-desc">Criação de planos de trabalho padrão, matriz de responsabilidades, controle orçamentário e regras claras de SLA e aprovação.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 3</span>
+                <span class="phase-name">Ciclos de OKRs e Ágil</span>
+                <span class="phase-desc">Implantação de Scrum e Kanban com metas trimestrais (OKRs), alocação balanceada de recursos e revisão quinzenal de gargalos.</span>
+              </div>
+              <div class="phase-step">
+                <span class="phase-num">Fase 4</span>
+                <span class="phase-name">Comitês e Expansão</span>
+                <span class="phase-desc">Reuniões executivas periódicas com clientes e diretoria apresentando status reports, rentabilidade e planos de expansão de conta.</span>
+              </div>
+            </div>
+
             <div class="project-body">
               <div class="project-narrative">
-                <h4 data-i18n="labels.objective">Objetivo do projeto</h4>
-                <p data-i18n="p4.obj">Dar previsibilidade, governança e rigor analítico a um portfólio de contas B2B e B2C com mais de R$ 12 milhões anuais em receita, reduzindo gargalos operacionais e sustentando crescimento de margem e retenção.</p>
-                <h4 data-i18n="labels.role">Atuação na coordenação do projeto</h4>
+                <h4 data-i18n="labels.scenario">Cenário e desafio inicial</h4>
+                <p data-i18n="p4.obj">O crescimento simultâneo de contas B2B e B2C (com faturamento acima de R$ 12 milhões/ano) gerou gargalos operacionais, falta de previsibilidade nos cronogramas e pressão sobre a retenção de contratos.</p>
+                <h4 data-i18n="labels.governance">Governança e decisões de projeto</h4>
                 <ul class="clean-list" data-i18n-list="p4.bullets">
-                  <li>Condução de <strong>governança de PMO</strong>, <strong>planos de trabalho</strong>, escopo, cronogramas, <strong>cumprimento de prazos</strong>, <strong>alocação de recursos</strong>, <strong>gestão de riscos</strong> e <strong>execução orçamentária</strong> para contas de mídia paga, conteúdo e performance.</li>
-                  <li>Implantação de rotinas trimestrais por <strong>OKRs e KPIs</strong> com <strong>Scrum e Kanban</strong>, controle de <strong>SLA</strong> e supervisão técnica de squads de 7 a 10 profissionais.</li>
-                  <li>Realização de análises de mercado, concorrência e rentabilidade para orientar decisões de expansão e mix de canais.</li>
-                  <li>Condução de reuniões de acompanhamento, <strong>status reports</strong> e governança entre áreas internas, parceiros, fornecedores e diretoria.</li>
+                  <li><strong>Gestão de escopo e capacidade:</strong> implementei controle formal de planos de trabalho e alocação de recursos para evitar promessas fora da capacidade do squad.</li>
+                  <li><strong>Ritos transparentes com stakeholders:</strong> padronizei reuniões de acompanhamento e <strong>status reports</strong> unindo entregas, risco e impacto financeiro junto a parceiros e diretoria.</li>
+                  <li><strong>Decisões comerciais baseadas em dados:</strong> incorporei análises de mercado, concorrência e margem para orientar expansão de contas e mix de mídia.</li>
                 </ul>
+                <div class="deliverables-box">
+                  <h4 data-i18n="labels.deliverables">Entregáveis que ficaram na operação</h4>
+                  <p data-i18n="p4.deliv">Metodologia de PMO para contas de marketing, quadros Scrum e Kanban padronizados, cadência trimestral de OKRs e modelo executivo de status report e rentabilidade.</p>
+                </div>
               </div>
               <div class="project-results">
-                <h4 data-i18n="labels.results">Resultados medidos</h4>
+                <h4 data-i18n="labels.results">Impacto medido</h4>
                 <div class="kpi-pair">
                   <div class="kpi-box">
                     <span class="kpi-num">+38%</span>
-                    <span class="kpi-text" data-i18n="p4.r1">ganho de eficiência na execução das entregas</span>
+                    <span class="kpi-text" data-i18n="p4.r1">eficiência na execução das entregas e -27% em gargalos</span>
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">92 NPS</span>
@@ -328,43 +526,71 @@
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">+28%</span>
-                    <span class="kpi-text" data-i18n="p4.r4">aumento no lucro operacional e -27% em gargalos</span>
+                    <span class="kpi-text" data-i18n="p4.r4">aumento no lucro operacional</span>
                   </div>
                 </div>
                 <div class="tag-row" data-i18n-tags="p4.tags" aria-label="Competências aplicadas">
-                  <span class="chip">Governança de Portfólio</span>
-                  <span class="chip">Planos de Trabalho</span>
+                  <span class="chip">PMO e Portfólio</span>
                   <span class="chip">Scrum e Kanban</span>
                   <span class="chip">OKRs e KPIs</span>
-                  <span class="chip">Fornecedores e Parceiros</span>
+                  <span class="chip">Alocação de Recursos</span>
                   <span class="chip">NPS e Retenção</span>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 05 -->
+          <!-- Case 05 -->
           <article class="project-card" data-category="growth">
             <header class="project-header">
               <div>
-                <p class="project-meta" data-i18n="p5.meta">Med Prime | Coordenadora de Projetos e Marketing Digital | 2016 a 2020</p>
+                <p class="project-meta" data-i18n="p5.meta">Case 05 | Med Prime | Equipe multidisciplinar de 10 profissionais | 2016 a 2020</p>
                 <h3 class="project-title" data-i18n="p5.title">Coordenação de Projetos de Aquisição Digital, Conteúdo e Implantação Web</h3>
               </div>
               <span class="project-tag-cat" data-i18n="p5.badge">Projetos Digitais e Aquisição</span>
             </header>
+
+            <p class="case-phases-title" data-i18n="labels.cycle">Ciclo de vida e estruturação do projeto</p>
+            <div class="case-phases" data-i18n-phases="p5.phases">
+              <div class="phase-step">
+                <span class="phase-num">Fase 1</span>
+                <span class="phase-name">Briefing e Escopo</span>
+                <span class="phase-desc">Alinhamento de objetivos comerciais, definição de escopo, viabilidade financeira, orçamento e alocação dos 10 profissionais.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 2</span>
+                <span class="phase-name">Cronograma e Produção</span>
+                <span class="phase-desc">Condução paralela das frentes de conteúdo, inbound, mídia paga e desenvolvimento web com controle de prazos e dependências.</span>
+              </div>
+              <div class="phase-step is-mid">
+                <span class="phase-num">Fase 3</span>
+                <span class="phase-name">Homologação e Go-Live</span>
+                <span class="phase-desc">Testes funcionais (UAT), validação de rastreamento, lançamento assistido das campanhas e páginas de conversão.</span>
+              </div>
+              <div class="phase-step">
+                <span class="phase-num">Fase 4</span>
+                <span class="phase-name">Otimização e ROI</span>
+                <span class="phase-desc">Acompanhamento de MQL, SQL, CAC, CPR e CPL em status reports executivos para ajustar funil e sustentar expansão.</span>
+              </div>
+            </div>
+
             <div class="project-body">
               <div class="project-narrative">
-                <h4 data-i18n="labels.objective">Objetivo do projeto</h4>
-                <p data-i18n="p5.obj">Estruturar o ciclo completo de projetos digitais (aquisição, inbound marketing e implantação web) com previsibilidade de entrega, redução do custo por lead e expansão sustentável de receita.</p>
-                <h4 data-i18n="labels.role">Atuação na coordenação do projeto</h4>
+                <h4 data-i18n="labels.scenario">Cenário e desafio inicial</h4>
+                <p data-i18n="p5.obj">Projetos digitais e lançamentos web sofriam com retrabalho entre criação, mídia e tecnologia, elevando o custo por lead (CPL) e comprometendo a previsibilidade de entrega e a margem da agência.</p>
+                <h4 data-i18n="labels.governance">Governança e decisões de projeto</h4>
                 <ul class="clean-list" data-i18n-list="p5.bullets">
-                  <li>Coordenação de equipe de 10 profissionais na entrega ponta a ponta (<strong>E2E</strong>) de projetos de <strong>comunicação digital e implantação web</strong> com <strong>métodos ágeis e preditivos</strong> (briefing, definição de escopo, alocação de recursos, cronograma, gestão de riscos, <strong>homologação UAT e Go-Live</strong>).</li>
-                  <li>Liderança de projetos de <strong>aquisição e qualificação de leads (MQL e SQL)</strong>, mídia paga e <strong>inbound marketing</strong> para contas B2B e B2C, com foco em <strong>CAC, CPL, CPR e ROI</strong>.</li>
-                  <li>Consolidação de <strong>relatórios executivos e status reports</strong> com dados financeiros, operacionais e de marketing para <strong>gestão de orçamento (budget)</strong>, viabilidade e ROI.</li>
+                  <li><strong>Fluxo de entrega estruturado:</strong> padronizei as passagens entre briefing, produção, homologação (UAT) e Go-Live com donos e prazos claros para cada frente.</li>
+                  <li><strong>Foco em qualidade do lead:</strong> conectei conteúdo, inbound e mídia paga a critérios de qualificação (<strong>MQL e SQL</strong>) para derrubar o <strong>CPL</strong> sem perder volume.</li>
+                  <li><strong>Controle financeiro por projeto:</strong> implantei relatórios consolidando orçamento, margem e viabilidade para embasar decisões de expansão comercial.</li>
                 </ul>
+                <div class="deliverables-box">
+                  <h4 data-i18n="labels.deliverables">Entregáveis que ficaram na operação</h4>
+                  <p data-i18n="p5.deliv">Esteira padronizada de projetos digitais e web, checklist de homologação (UAT) e Go-Live, funis de aquisição B2B/B2C e painel executivo de viabilidade e margem.</p>
+                </div>
               </div>
               <div class="project-results">
-                <h4 data-i18n="labels.results">Resultados medidos</h4>
+                <h4 data-i18n="labels.results">Impacto medido</h4>
                 <div class="kpi-pair">
                   <div class="kpi-box">
                     <span class="kpi-num">+42%</span>
@@ -376,7 +602,7 @@
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">+55%</span>
-                    <span class="kpi-text" data-i18n="p5.r3">aumento na produtividade da equipe e +37% ao ano em KPIs</span>
+                    <span class="kpi-text" data-i18n="p5.r3">produtividade da equipe e +37% ao ano em KPIs</span>
                   </div>
                   <div class="kpi-box">
                     <span class="kpi-num">+30%</span>
@@ -384,12 +610,12 @@
                   </div>
                 </div>
                 <div class="tag-row" data-i18n-tags="p5.tags" aria-label="Competências aplicadas">
-                  <span class="chip">Ciclo de Vida de Projetos</span>
+                  <span class="chip">Ciclo E2E</span>
                   <span class="chip">Implantação Web</span>
-                  <span class="chip">Inbound e Mídia Paga</span>
-                  <span class="chip">Redução de CPL</span>
-                  <span class="chip">Controle Orçamentário</span>
-                  <span class="chip">Homologação e Go-Live</span>
+                  <span class="chip">MQL e SQL</span>
+                  <span class="chip">CAC, CPR e CPL</span>
+                  <span class="chip">UAT e Go-Live</span>
+                  <span class="chip">Orçamento e ROI</span>
                 </div>
               </div>
             </div>
@@ -451,7 +677,7 @@
             <h3 data-i18n="skills.c1Title">Gestão e Coordenação de Projetos</h3>
             <ul class="clean-list" data-i18n-list="skills.c1List">
               <li>Planejamento tático-operacional, planos de trabalho, escopo, roadmap, backlog e cronogramas</li>
-              <li>Gestão híbrida (Ágil, Scrum, Kanban, Preditivo e PMBOK), PMO, OKRs e KPIs</li>
+              <li>Gestão híbrida (governança PMBOK, ciclos Scrum, fluxo Kanban e OKRs) e PMO</li>
               <li>Execução orçamentária (budget), cumprimento de prazos, SLA, Lead Time e gestão de riscos</li>
               <li>Gestão de mudanças, homologação (UAT), Go-Live e supervisão técnica de equipes</li>
               <li>Articulação com áreas internas, parceiros e fornecedores</li>
@@ -462,7 +688,7 @@
             <h3 data-i18n="skills.c2Title">Comunicação e Marketing Digital</h3>
             <ul class="clean-list" data-i18n-list="skills.c2List">
               <li>Mídia paga (Meta Ads e Google Ads) e estratégias orgânicas</li>
-              <li>Jornada completa do usuário (atração, conversão, engajamento, permanência e conclusão)</li>
+              <li>Jornada completa do usuário (atração de leads, conversão, engajamento, permanência e conclusão)</li>
               <li>SEO, Inbound Marketing, Branding e gestão de conteúdo</li>
               <li>Testes A/B, otimização de funil (MQL e SQL), CAC, LTV, ROI, ROAS, CPR e CPL</li>
             </ul>
@@ -472,19 +698,18 @@
             <h3 data-i18n="skills.c3Title">Martech, CRM e Automação</h3>
             <ul class="clean-list" data-i18n-list="skills.c3List">
               <li>WhatsApp Business, WhatsApp Cloud API, Zenvia, Manychat e Typebot</li>
-              <li>Campanhas de disparo em massa, segmentação de bases e réguas</li>
-              <li>Zoho CRM, Hubspot, RD Station, Salesforce, Kommo e Leadster</li>
-              <li>N8n, Make, Zapier, Evolution API, APIs REST e webhooks</li>
+              <li>Campanhas de disparo em massa, segmentação de bases e réguas de relacionamento</li>
+              <li>Zoho CRM, Hubspot, RD Station e Salesforce</li>
+              <li>N8n, Make, APIs REST e webhooks</li>
             </ul>
           </div>
 
           <div class="skill-group">
-            <h3 data-i18n="skills.c4Title">Dados, BI e IA Aplicada (AI Ops)</h3>
+            <h3 data-i18n="skills.c4Title">Dados, BI e IA Aplicada</h3>
             <ul class="clean-list" data-i18n-list="skills.c4List">
-              <li>GA4, Google Tag Manager (GTM), Search Console e Pixel da Meta</li>
+              <li>GA4, Google Tag Manager (GTM), Google Search Console e Pixel da Meta</li>
               <li>Looker Studio, Zoho Analytics, ClickUp, Monday e Trello</li>
-              <li>Projetos de IA, automação de processos e IA Generativa</li>
-              <li>Sistemas multiagentes, LLMs (Claude, OpenAI, Gemini, Ollama), RAG, MCP e gestão de custos de API</li>
+              <li>IA Generativa aplicada a projetos, comunicação, automação de processos e análise de dados (Claude, OpenAI e Gemini)</li>
             </ul>
           </div>
         </div>
@@ -572,6 +797,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261216a"></script>
+  <script src="script.js?v=20261217a"></script>
 </body>
 </html>
