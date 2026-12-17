@@ -188,7 +188,7 @@
         }
       ],
       "p4.obj":
-        "O crescimento simultâneo de contas B2B e B2C (com faturamento acima de R$ 12 milhões/ano) gerou gargalos operacionais, falta de previsibilidade nos cronogramas e pressão sobre a retenção de contratos.",
+        "Geriu projetos e contas B2B e B2C, incluindo empresas com faturamento anual de R$ 12 milhões. O crescimento simultâneo das contas gerou gargalos operacionais, falta de previsibilidade nos cronogramas e pressão sobre a retenção de contratos.",
       "p4.bullets": [
         "<strong>Gestão de escopo e capacidade:</strong> implementei controle formal de planos de trabalho e alocação de recursos para evitar promessas fora da capacidade do squad.",
         "<strong>Ritos transparentes com stakeholders:</strong> padronizei reuniões de acompanhamento e <strong>status reports</strong> unindo entregas, risco e impacto financeiro junto a parceiros e diretoria.",
@@ -251,7 +251,7 @@
       "exp.e2sector": "Agência de Marketing",
       "exp.e2role": "Coordenadora de Projetos e Marketing",
       "exp.e2desc":
-        "Gestão de portfólio de projetos e contas B2B e B2C com mais de R$ 12 milhões/ano em receita, implantação de OKRs, Scrum e Kanban (+38% eficiência, -27% gargalos), governança com parceiros e diretoria (NPS 92, -35% churn) e expansão comercial (+45% share, +28% lucro operacional).",
+        "Geriu projetos e contas B2B e B2C, incluindo empresas com faturamento anual de R$ 12 milhões. Implantação de OKRs, Scrum e Kanban (+38% eficiência, -27% gargalos), governança com parceiros e diretoria (NPS 92, -35% churn) e expansão comercial (+45% share, +28% lucro operacional).",
       "exp.e3period": "03/2016 a 08/2020",
       "exp.e3sector": "Agência de Marketing",
       "exp.e3role": "Coordenadora de Projetos e Marketing Digital",
@@ -509,7 +509,7 @@
         }
       ],
       "p4.obj":
-        "Simultaneous growth across B2B and B2C accounts (exceeding BRL 12M/year in revenue) created delivery bottlenecks, low schedule predictability and pressure on contract retention.",
+        "Managed B2B and B2C projects and accounts, including companies with BRL 12 million in annual revenue. Simultaneous growth across accounts created delivery bottlenecks, low schedule predictability and pressure on contract retention.",
       "p4.bullets": [
         "<strong>Scope and capacity control:</strong> implemented formal work plans and resource allocation rules to prevent commitments beyond squad capacity.",
         "<strong>Transparent stakeholder governance:</strong> standardized review committees and <strong>status reports</strong> linking deliverables, risks and financial impact for partners and executives.",
@@ -572,7 +572,7 @@
       "exp.e2sector": "Marketing Agency",
       "exp.e2role": "Project and Marketing Manager",
       "exp.e2desc":
-        "Portfolio management of B2B and B2C projects and accounts exceeding BRL 12M/year in revenue, rollout of OKRs, Scrum and Kanban (+38% efficiency, -27% bottlenecks), governance with partners and executives (NPS 92, -35% churn) and commercial growth (+45% share, +28% operating profit).",
+        "Managed B2B and B2C projects and accounts, including companies with BRL 12 million in annual revenue. Rollout of OKRs, Scrum and Kanban (+38% efficiency, -27% bottlenecks), governance with partners and executives (NPS 92, -35% churn) and commercial growth (+45% share, +28% operating profit).",
       "exp.e3period": "03/2016 to 08/2020",
       "exp.e3sector": "Marketing Agency",
       "exp.e3role": "Digital Marketing and Project Coordinator",
